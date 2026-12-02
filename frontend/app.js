@@ -1,5 +1,8 @@
 // Same-origin relative path: the ALB Ingress routes /movies to the backend service.
-const API_URL = "/movies";
+// For local development, use the backend directly. In production, the relative path works via ALB/Ingress.
+const API_URL = window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1"
+    ? "http://localhost:18080/movies"
+    : "/movies";
 
 fetch(API_URL)
   .then(response => response.json())

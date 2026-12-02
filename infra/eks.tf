@@ -1,6 +1,6 @@
 module "eks" {
   source  = "terraform-aws-modules/eks/aws"
-  version = "21.29.0"
+  version = "2.10.0"
 
   name               = local.cluster_name
   kubernetes_version = var.kubernetes_version
@@ -9,7 +9,7 @@ module "eks" {
   subnet_ids = module.vpc.private_subnets # workers + control-plane ENIs live in private subnets
 
   # API endpoint: public so GitHub-hosted runners can run kubectl/helm; IAM auth is always required.
-  endpoint_public_access       = true
+  endpoint_public_access       = false
   endpoint_private_access      = true
   endpoint_public_access_cidrs = var.endpoint_public_access_cidrs
 

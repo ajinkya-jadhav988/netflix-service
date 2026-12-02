@@ -13,19 +13,19 @@ public class MovieService {
             1L,
             "Breaking Bad",
             "Drama",
-            "/images/Breaking_Bad_title_card.png"
+            "http://localhost:8081/images/Breaking_Bad_title_card.png"
         ),
         new Movie(
             2L,
             "Money Heist",
             "Thriller",
-            "/images/MoneyHeist-Korea-logo.png"
+            "http://localhost:8081/images/MoneyHeist-Korea-logo.png"
         ),
         new Movie(
             3L,
             "Stranger Things",
             "Sci-Fi",
-            "/images/wp11155493.jpg"
+            "http://localhost:8081/images/wp11155493.jpg"
         )
     );
 
